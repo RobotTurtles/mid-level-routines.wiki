@@ -21,6 +21,7 @@ Now that you have all the basics in place, we need to tell the turtle what file 
 
 1. Create a file "Launcher.sh", nano Launcher.sh
 1. Add the following:
+
     #!/bin/sh
     cd /home/pi/mid-level-routines
     sudo python TurnToFace.py    
