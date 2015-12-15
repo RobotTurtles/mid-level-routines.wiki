@@ -20,8 +20,10 @@ Now that you have all the basics in place, we need to tell the turtle what file 
     @reboot sh /home/pi/Launcher.sh >/home/pi/logs/cronlog 2>&1
 
 1. Create a file "Launcher.sh", nano Launcher.sh
-1. Add the following:
+### File Contents
 
-    #!/bin/sh
-    cd /home/pi/mid-level-routines
-    sudo python TurnToFace.py    
+     \#!/bin/sh
+
+     cd /home/pi/mid-level-routines
+
+     sudo python TurnToFace.py    
