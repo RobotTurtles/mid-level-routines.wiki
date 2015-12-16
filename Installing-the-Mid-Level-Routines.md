@@ -34,3 +34,6 @@ Note: If it asks you for an editor, go ahead and choose "2. /bin/nano"
      \#!/bin/sh   
      cd /home/pi/mid-level-routines   
      sudo python TurnToFace.py      
+
+= Turtle is ready to go!
+Congratulations! Your turtle should now be ready to go!
