@@ -16,14 +16,21 @@ For this step, you'll need a screw driver that can fit your servos, as well as t
 Now that you have all the basics in place, we need to tell the turtle what file to launch on boot. We do this by editing the cron.tab (This is unix's utility for running automated jobs)
 
 1. Edit the crontab
+    
+    sudo crontab -e
+
+Note: If it asks you for an editor, go ahead and choose "2. /bin/nano"
+
+1. Add the following line
 
     @reboot sh /home/pi/Launcher.sh >/home/pi/logs/cronlog 2>&1
 
-1. Create a file "Launcher.sh", nano Launcher.sh
-### File Contents
+1. Create a file "Launcher.sh", to the raspberry pi home directory: 
 
-     \#!/bin/sh
+    cd ~  
+    nano Launcher.sh  
 
-     cd /home/pi/mid-level-routines
-
-     sudo python TurnToFace.py    
+1. Add the following:   
+     \#!/bin/sh   
+     cd /home/pi/mid-level-routines   
+     sudo python TurnToFace.py      
