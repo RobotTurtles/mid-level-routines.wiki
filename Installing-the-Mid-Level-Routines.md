@@ -12,6 +12,12 @@ For this step, you'll need a screw driver that can fit your servos, as well as t
 1. Ideally "nothing should happen", ie the motors are fully calibrated. To verify, adjust a servo slightly to force the motor to start moving. 
 1. If the motor(s) is moving, you want to adjust the motor until neither motor is moving at all
 
+## Create a "log" directory
+This is where the "turtle thoughts" will go
+
+1. `cd ~`
+1. `mkdir logs`
+
 ## Setting up the initial "boot file"
 Now that you have all the basics in place, we need to tell the turtle what file to launch on boot. We do this by editing the cron.tab (This is unix's utility for running automated jobs)
 
@@ -34,6 +40,10 @@ Note: If it asks you for an editor, go ahead and choose "2. /bin/nano"
      \#!/bin/sh   
      cd /home/pi/mid-level-routines   
      sudo python TurnToFace.py      
+
+1. Make the file executable: 
+
+    chmod +x Launcher.sh
 
 = Turtle is ready to go!
 Congratulations! Your turtle should now be ready to go!
